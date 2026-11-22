@@ -1,0 +1,9 @@
+{
+  "pluginId": "neodex.decorsakura",
+  "repo": "NDesumeur/neodex-plugin-decor-sakura",
+  "version": "1.0.0",
+  "sha256": "f0373b81ca5b80faf7bf9bfd9b9a21004e582f83820a0b083a48365509cc36f0",
+  "approvedAt": "2026-11-22T19:05:25.682Z",
+  "neobase": ">=4.1.0",
+  "signature": "8FpJ0avSNAy3e883IluoZuFI4R5EXRPdIoZtVt2GVvaaERXBzlfv9/RV8gugu+3nFLE5uJy0TFWc/rQOodcUDg=="
+}
