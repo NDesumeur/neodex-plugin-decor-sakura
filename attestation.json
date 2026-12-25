@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.decorsakura",
   "repo": "NDesumeur/neodex-plugin-decor-sakura",
-  "version": "1.0.0",
-  "sha256": "f0373b81ca5b80faf7bf9bfd9b9a21004e582f83820a0b083a48365509cc36f0",
-  "approvedAt": "2026-11-22T19:05:25.682Z",
+  "version": "1.1.0",
+  "sha256": "d32d875c5713bf7a63580f798f40f50d36af05c4d577f35e45634ea7956e7c3e",
+  "approvedAt": "2026-12-25T02:28:42.153Z",
   "neobase": ">=4.1.0",
-  "signature": "8FpJ0avSNAy3e883IluoZuFI4R5EXRPdIoZtVt2GVvaaERXBzlfv9/RV8gugu+3nFLE5uJy0TFWc/rQOodcUDg=="
+  "signature": "cE1YH+OcoafHdL9RpiRiG4HkPIoTMl3KWu32DWdre5drfvMwb2iopJgegfrqb0v9wSyBfKqjINi4WSnLtwM0CQ=="
 }
